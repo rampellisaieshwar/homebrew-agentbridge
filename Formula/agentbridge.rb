@@ -3,8 +3,8 @@ class Agentbridge < Formula
 
   desc "Reach Claude Code, Codex and agy sessions on your Mac from Telegram"
   homepage "https://github.com/rampellisaieshwar/agentbridge"
-  url "https://github.com/rampellisaieshwar/agentbridge/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "5f2996ace2c3ad82b58f9a37c55d0fb79f52bfebc1b53631dd9c001d6dec87bd"
+  url "https://github.com/rampellisaieshwar/agentbridge/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "913f8f777849c471fcfcc2a6bcd68a719348f2aeb8d60153f6a43cb52866585d"
   license "MIT"
 
   depends_on :macos
